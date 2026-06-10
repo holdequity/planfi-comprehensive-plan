@@ -1,0 +1,24 @@
+{
+  "name": "planfi",
+  "owner": {
+    "name": "holdequity",
+    "url": "https://github.com/holdequity"
+  },
+  "metadata": {
+    "description": "planfi skills — financial planning and real-estate investment analysis powered by the public planfi MCP.",
+    "version": "1.5.0"
+  },
+  "plugins": [
+    {
+      "name": "comprehensive-plan",
+      "source": "./skills/comprehensive-plan",
+      "description": "One comprehensive financial plan in a single deliverable — retirement/FIRE projection with Monte Carlo backtesting, 529 college funding status, estate-tax exposure, and life/disability insurance protection gaps, every number engine-computed.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": {
+        "name": "holdequity",
+        "url": "https://github.com/holdequity"
+      }
+    }
+  ]
+}
